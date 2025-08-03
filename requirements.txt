@@ -1,0 +1,14 @@
+# Requirements for Caldera Attack Module
+requests>=2.25.1
+urllib3>=1.26.0
+
+# Requirements for Network Environment
+gymnasium>=1.1.1
+scapy>=2.6.1
+psutil>=7.0.0
+numpy>=2.0.2
+pandas>=2.3.1
+
+# Requirements for A2C Agent
+torch>=2.7.1
+matplotlib>=3.10.5
